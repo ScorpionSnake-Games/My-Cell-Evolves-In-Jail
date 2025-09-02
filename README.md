@@ -1,2 +1,3 @@
 # My-Cell-Evolves-In-Jail
-EVOLUTION~
+EVOLUTION GAME~
+Current Version 0.1.0
